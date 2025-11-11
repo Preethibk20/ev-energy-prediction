@@ -1,0 +1,6 @@
+@echo off
+echo Installing Streamlit if needed...
+pip install streamlit
+echo.
+echo Starting Vehicle Energy Predictor Interface...
+python -m streamlit run app.py
